@@ -1,11 +1,16 @@
-<nav class="nav-links">
-  <div class="logo">Lekha Jokha <span class="subtitle">(Expense Tracker)</span></div>
-  <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
-  <a routerLink="/incomes">Incomes</a>
-  <a routerLink="/expenses">Expenses</a>
-  <a routerLink="/add">Add Transaction</a>
-  <a routerLink="/report">Reports</a>
-</nav>
+@if (authService.isLoggedIn()) {
+  <nav class="nav-links">
+    <div class="logo">Lekha Jokha <span class="subtitle">(Expense Tracker)</span></div>
+    <div class="nav-items">
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/incomes">Incomes</a>
+      <a routerLink="/expenses">Expenses</a>
+      <a routerLink="/add">Add Transaction</a>
+      <a routerLink="/report">Reports</a>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </nav>
+}
 
 <div class="container">
   <router-outlet></router-outlet>
