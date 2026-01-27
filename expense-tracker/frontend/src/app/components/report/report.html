@@ -1,0 +1,31 @@
+<div class="report-container">
+    <h2>Monthly Financial Report</h2>
+
+    <div class="date-filter">
+        <label>Start Date: <input type="date" [(ngModel)]="startDate"></label>
+        <label>End Date: <input type="date" [(ngModel)]="endDate"></label>
+        <button class="btn btn-primary" (click)="loadStats()">Update</button>
+    </div>
+
+    <div class="summary-section">
+        <div class="summary-item">
+            <span>Total Income</span>
+            <span class="value income">{{ stats.totalIncome | currency:'INR' }}</span>
+        </div>
+        <div class="summary-item">
+            <span>Total Expenses</span>
+            <span class="value expense">{{ stats.totalExpense | currency:'INR' }}</span>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-item total">
+            <span>Net Savings</span>
+            <span class="value" [class.positive]="stats.balance >= 0" [class.negative]="stats.balance < 0">
+                {{ stats.balance | currency:'INR' }}
+            </span>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button class="btn btn-secondary" (click)="downloadPdf()">Download PDF Report</button>
+    </div>
+</div>

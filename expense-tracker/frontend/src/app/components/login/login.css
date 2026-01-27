@@ -1,0 +1,77 @@
+.login-container {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.mobile-input,
+.otp-input {
+    max-width: 300px;
+    margin: 0 auto;
+    font-size: 18px;
+    padding: 12px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.otp-section {
+    margin-top: 20px;
+}
+
+.mobile-display {
+    background: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 350px;
+}
+
+.mobile-label {
+    font-size: 12px;
+    color: #718096;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.mobile-value {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+.btn-link {
+    background: none;
+    border: none;
+    color: #4299e1;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.btn-link:hover {
+    color: #2b6cb0;
+}
+
+.otp-group {
+    margin: 30px 0;
+}
+
+.otp-hint {
+    font-size: 12px;
+    color: #718096;
+    margin-top: 8px;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #718096;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}

@@ -1,0 +1,74 @@
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 40px 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+}
+
+.stat-card.income::before {
+    background: #48bb78;
+}
+
+.stat-card.expense::before {
+    background: #f56565;
+}
+
+.stat-card.balance::before {
+    background: #4299e1;
+}
+
+.stat-card h3 {
+    margin: 0;
+    color: #a0aec0;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-card .amount {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 15px 0 0;
+    background: linear-gradient(45deg, #2d3748, #4a5568);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-card.income .amount {
+    background: linear-gradient(45deg, #2f855a, #48bb78);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-card.expense .amount {
+    background: linear-gradient(45deg, #c53030, #f56565);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-card.balance .amount {
+    background: linear-gradient(45deg, #2b6cb0, #4299e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.actions {
+    text-align: center;
+    margin-top: 20px;
+}

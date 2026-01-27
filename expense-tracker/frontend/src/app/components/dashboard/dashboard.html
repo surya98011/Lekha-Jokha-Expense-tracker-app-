@@ -1,0 +1,21 @@
+<div class="dashboard-container">
+    <h2>Dashboard</h2>
+    <div class="stats-grid">
+        <div class="card stat-card income">
+            <h3>Total Income</h3>
+            <p class="amount">{{ stats.totalIncome | currency:'INR' }}</p>
+        </div>
+        <div class="card stat-card expense">
+            <h3>Total Expenses</h3>
+            <p class="amount">{{ stats.totalExpense | currency:'INR' }}</p>
+        </div>
+        <div class="card stat-card balance">
+            <h3>Balance</h3>
+            <p class="amount">{{ stats.balance | currency:'INR' }}</p>
+        </div>
+    </div>
+
+    <div class="actions">
+        <a routerLink="/add" class="btn btn-primary">Add Transaction</a>
+    </div>
+</div>
